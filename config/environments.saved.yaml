@@ -1,0 +1,18 @@
+# Environments saved from Cognos TestOps admin area. No secrets here: credentials are in .env.saved.
+environments:
+  ews:
+    name: EWS
+    baseUrl: http://10.31.15.10:8082/EWS/Home/main#/ActionEventDiary
+    loginPath: /
+    auth:
+      type: form
+      users:
+        bankadmin:
+          usernameVar: UTA_EWS_BANKADMIN_USER
+          passwordVar: UTA_EWS_BANKADMIN_PASS
+    allowMutations: false
+    isProduction: false
+    timeouts:
+      navigation: 30000
+      element: 15000
+      slowLoad: 60000
